@@ -7,6 +7,9 @@ Gears that are not round were new to me, so a lot of this was learning by trial 
 `Lua` `Parametric CAD` `Additive Manufacturing` `Gear Design`
 
 🎥 [Educational video made by the group (unlisted)](https://youtu.be/KgX8YWpbNac)
+![printed elliptical gear set](printed%20gear.jpeg)
+
+*The printed demonstrator: the gear pair on its base plate. The right gear turns on an axle that sits off its centre, in the focus of the ellipse, which is what makes the transmission ratio change during each turn.*
 
 ## What is in this repo
 
