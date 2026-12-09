@@ -7,12 +7,14 @@ Gears that are not round were new to me, so a lot of this was learning by trial 
 `Lua` `Parametric CAD` `Additive Manufacturing` `Gear Design`
 
 🎥 [Educational video made by the group (unlisted)](https://youtu.be/KgX8YWpbNac)
+
 ![printed elliptical gear set](printed%20gear.jpeg)
 
 *The printed demonstrator: the gear pair on its base plate. The right gear turns on an axle that sits off its centre, in the focus of the ellipse, which is what makes the transmission ratio change during each turn.*
 
 ## What is in this repo
 
+* `printed gear.jpeg`: photo of the printed demonstrator.
 * `EllipticalGearGenerator.lua`: my script, written for IceSL, the Lua based modelling tool we used in the course. It only contains the generation logic, not the slicer or print settings.
 * `elliptical_gear_set.stl`: the gear pair the script produces.
 * `elevator-pitch.pdf`: the group's hand drawn pitch slides. The idea was a quieter, smoother gear drive with a built in variable transmission ratio, for example for robot arms on a production line.
